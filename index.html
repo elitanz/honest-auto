@@ -1,282 +1,486 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Honest Auto Inc. · Trusted Auto Repair in Plymouth, MN Since 2003</title>
-  <meta name="description" content="Honest Auto Inc. is an owner-operated auto repair shop in Plymouth, Minnesota. Fair, up-front pricing on diagnostics, brakes, oil changes, transmissions & more. 4.8★ on Google. Call (612) 599-7331." />
-  <meta name="theme-color" content="#14161b" />
-
-  <!-- Open Graph / social preview -->
-  <meta property="og:title" content="Honest Auto Inc. · Plymouth, MN" />
-  <meta property="og:description" content="The name says it all. Owner-operated auto repair with fair, up-front pricing — serving Plymouth since 2003. 4.8★ on Google." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&q=70" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-
-  <!-- Structured data for SEO / Google rich results -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "AutoRepair",
-    "name": "Honest Auto Inc.",
-    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&q=70",
-    "telephone": "+1-612-599-7331",
-    "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "17730 Old Rockford Rd",
-      "addressLocality": "Plymouth",
-      "addressRegion": "MN",
-      "postalCode": "55446",
-      "addressCountry": "US"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "191"
-    },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:30", "closes": "18:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:30", "closes": "17:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:30", "closes": "18:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:30", "closes": "18:00" }
-    ],
-    "sameAs": ["https://www.facebook.com/honestautoplymouth/"]
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Honest Auto Inc. · Trusted Auto Repair in Plymouth, MN Since 2003</title>
+<meta name="description" content="Honest Auto Inc. is an owner-operated auto repair shop in Plymouth, Minnesota. Straightforward diagnostics, fair up-front pricing, and repairs done right the first time. 4.8★ on Google. Call (612) 599-7331." />
+<meta name="theme-color" content="#101317" />
+<meta property="og:title" content="Honest Auto Inc. · Plymouth, MN" />
+<meta property="og:description" content="Owner-operated auto repair with fair, up-front pricing — serving Plymouth since 2003. 4.8★ on Google." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="poster.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="preload" as="image" href="frames/f001.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Honest Auto Inc.",
+  "image": "poster.jpg",
+  "telephone": "+1-612-599-7331",
+  "priceRange": "$$",
+  "address": { "@type": "PostalAddress", "streetAddress": "17730 Old Rockford Rd", "addressLocality": "Plymouth", "addressRegion": "MN", "postalCode": "55446", "addressCountry": "US" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "191" },
+  "sameAs": ["https://www.facebook.com/honestautoplymouth/"]
+}
+</script>
+<style>
+  :root{
+    --ink:#eef1f4;--muted:#9aa3ad;--bg:#101317;--bg2:#191e25;
+    --amber:#f0a93f;--amber2:#ffc46b;--steel:#7fa0bd;
+    --card:#181d24;--line:rgba(240,169,63,.16);--maxw:1180px;
   }
-  </script>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Barlow",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,.display{font-family:"Barlow Condensed",sans-serif;font-weight:700;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .eyebrow{font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);font-weight:600}
+
+  .nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;
+    background:rgba(16,19,23,.82);backdrop-filter:blur(10px);border-bottom:1px solid transparent;
+    transform:translateY(-110%);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s,background .4s}
+  body.nav-show .nav{transform:none;opacity:1;border-bottom-color:var(--line)}
+  .brand{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  .brand span{color:var(--amber)}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{font-size:.95rem;color:var(--muted);transition:color .25s;font-weight:500}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:8px;font-weight:600;font-size:.95rem;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;
+    background:var(--amber);color:#1b1306;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(240,169,63,.7);background:var(--amber2)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--amber)}
+  @media(max-width:760px){.nav-links a:not(.btn){display:none}}
+
+  /* SCROLL-SCRUB HERO */
+  .scrollhero{position:relative;height:340vh;background:#0a0d11}
+  body.fallback .scrollhero{height:100vh}
+  .stage{position:sticky;top:0;height:100vh;width:100%;overflow:hidden}
+  body.fallback .stage{position:relative}
+  #frameCanvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  #heroVideo,#heroPoster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+  body.fallback #frameCanvas{display:none}
+  body.show-video #heroVideo{display:block}
+  body.show-poster #heroPoster{display:block}
+  .stage-overlay{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(10,13,17,.5),rgba(10,13,17,.28) 38%,rgba(10,13,17,.8))}
+  .caps{position:absolute;inset:0;z-index:3;pointer-events:none}
+  .cap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.18em;opacity:0;will-change:transform,opacity;padding:0 22px}
+  .cap-ey{font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;color:var(--amber2)}
+  .cap-title{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(3.4rem,13vw,11rem);letter-spacing:.02em;color:#fff;line-height:.9;text-shadow:0 8px 50px rgba(0,0,0,.6)}
+  .cap-sub{font-size:1.05rem;color:#e7ecf1;letter-spacing:.03em}
+  .cap-line{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(2.6rem,9vw,6.6rem);color:#fff;line-height:.98;text-transform:uppercase;text-shadow:0 8px 50px rgba(0,0,0,.6)}
+  .cap-note{margin-top:.5em;color:var(--amber2);font-size:1rem;letter-spacing:.04em;font-family:"Barlow"}
+  .startcue{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);z-index:4;color:#e7ecf1;font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:10px;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+  .startcue .wheel{width:24px;height:38px;border:2px solid #e7ecf1;border-radius:14px;position:relative}
+  .startcue .wheel::after{content:"";position:absolute;top:7px;left:50%;width:3px;height:7px;background:#e7ecf1;border-radius:2px;transform:translateX(-50%);animation:dip 1.5s infinite}
+  @keyframes dip{0%{opacity:0;transform:translate(-50%,-3px)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,12px)}}
+  .scrubbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.12);z-index:5}
+  .scrubbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--amber),var(--amber2));transition:width .08s linear}
+  .loadnote{position:absolute;left:50%;top:60%;transform:translateX(-50%);z-index:6;color:#e7ecf1;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+
+  section.block{position:relative;padding:clamp(70px,11vw,138px) 0}
+  .lift{margin-top:-44px;background:linear-gradient(180deg,var(--bg2),var(--bg));border-radius:34px 34px 0 0;position:relative;z-index:10;box-shadow:0 -36px 70px -34px rgba(0,0,0,.9)}
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+  .intro{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .intro h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:14px 0 22px}
+  .intro p{color:var(--muted);font-size:1.08rem;margin-bottom:18px;max-width:48ch}
+  .intro .photo{border-radius:16px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.8);position:relative}
+  .intro .photo img{width:100%;height:520px;object-fit:cover;transition:transform 1.2s ease}
+  .intro .photo:hover img{transform:scale(1.05)}
+  .badge{position:absolute;left:20px;bottom:20px;background:rgba(16,19,23,.9);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+  .badge b{font-family:"Barlow Condensed",sans-serif;color:var(--amber);font-size:2rem;display:block;line-height:1}
+  .badge small{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+  @media(max-width:840px){.intro{grid-template-columns:1fr;gap:34px}.intro .photo img{height:360px}}
+
+  .stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .stat{flex:1;min-width:130px;border:1px solid var(--line);border-radius:12px;padding:20px}
+  .stat b{font-family:"Barlow Condensed",sans-serif;font-size:2.4rem;color:var(--amber);display:block;line-height:1}
+  .stat small{color:var(--muted);font-size:.84rem;letter-spacing:.04em;text-transform:uppercase}
+
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 54px}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,3.8rem);margin-top:12px}
+  .sec-head p{color:var(--muted);margin-top:14px}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media(max-width:860px){.cards{grid-template-columns:1fr}}
+  .ecard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .4s ease,box-shadow .4s ease}
+  .ecard:hover{transform:translateY(-8px);box-shadow:0 26px 60px -28px rgba(0,0,0,.8)}
+  .ecard .ph{height:215px;overflow:hidden}
+  .ecard .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+  .ecard:hover .ph img{transform:scale(1.08)}
+  .ecard .body{padding:24px}
+  .ecard h3{font-size:1.5rem;margin-bottom:8px}
+  .ecard p{color:var(--muted);font-size:.96rem}
+
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+  .gallery a{overflow:hidden;border-radius:12px}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+  .gallery a:hover img{transform:scale(1.1)}
+  .gallery .tall{grid-row:span 2}
+  .gallery .wide{grid-column:span 2}
+  @media(max-width:860px){.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}}
+
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:860px){.quotes{grid-template-columns:1fr}}
+  .quote{background:linear-gradient(180deg,var(--card),rgba(24,29,36,.4));border:1px solid var(--line);border-radius:14px;padding:28px}
+  .quote .stars{color:var(--amber);letter-spacing:3px;margin-bottom:12px}
+  .quote p{font-size:1.08rem;color:var(--ink);margin-bottom:16px;font-style:italic}
+  .quote .who{color:var(--muted);font-size:.92rem;font-weight:600}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:stretch}
+  @media(max-width:840px){.visit{grid-template-columns:1fr}}
+  .visit h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:12px 0 18px}
+  .visit address{font-style:normal;color:var(--muted);margin-bottom:18px;line-height:1.7}
+  .hours{width:100%;border-collapse:collapse;margin-bottom:8px}
+  .hours td{padding:11px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  .hours td:last-child{text-align:right;color:var(--ink)}
+  .confirm{color:var(--amber);font-size:.82rem;margin:8px 0 0}
+  .visit .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .map{border-radius:14px;overflow:hidden;min-height:380px;border:1px solid var(--line)}
+  .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.25) saturate(1.05) invert(.92) hue-rotate(180deg)}
+
+  .closing{text-align:center;background:linear-gradient(180deg,var(--bg),#0a0d11)}
+  .closing h2{font-size:clamp(2.4rem,5.5vw,4rem);margin-bottom:14px}
+  .closing p{color:var(--muted);max-width:50ch;margin:0 auto 26px}
+
+  footer{border-top:1px solid var(--line);padding:44px 0;background:#0a0d11}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .foot .brand{font-size:1.5rem}
+  .foot small{color:var(--muted)}
+
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none}.startcue .wheel::after{animation:none}}
+</style>
 </head>
 <body>
 
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="nav">
-    <a href="#top" class="nav-brand">
-      <span class="brand-mark">HA</span>
-      <span class="brand-text">Honest <em>Auto</em></span>
-    </a>
-    <nav class="nav-links" id="navLinks">
+  <nav class="nav">
+    <div class="brand">HONEST <span>AUTO</span></div>
+    <div class="nav-links">
       <a href="#services">Services</a>
       <a href="#about">Our Story</a>
       <a href="#reviews">Reviews</a>
       <a href="#visit">Hours &amp; Directions</a>
-      <a href="tel:+16125997331" class="nav-cta">(612) 599-7331</a>
-    </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </header>
-
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
-    <div class="hero-bg" role="img" aria-label="A mechanic's hands turning a wrench on an engine"></div>
-    <div class="hero-inner">
-      <p class="hero-kicker reveal">Plymouth, Minnesota · Owner-operated since 2003</p>
-      <h1 class="reveal">Honest by name.<br /><span>Honest by trade.</span></h1>
-      <p class="hero-sub reveal">Straightforward diagnostics, fair up-front pricing, and repairs done
-        right the first time — by a master technician with over two decades under the hood.</p>
-      <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="tel:+16125997331">Call (612) 599-7331</a>
-        <a class="btn btn-ghost" href="sms:+17632203280">Text the Shop</a>
-      </div>
-      <div class="hero-rating reveal">
-        <span class="stars" aria-hidden="true">★★★★★</span>
-        <span><strong>4.8</strong> on Google · 191 reviews</span>
-      </div>
+      <a class="btn" href="tel:+16125997331">(612) 599-7331</a>
     </div>
-    <div class="hero-scroll" aria-hidden="true">▾</div>
-  </section>
+  </nav>
 
-  <!-- ============ TRUST BAR ============ -->
-  <section class="trustbar">
-    <div class="trust-item reveal"><strong>Since 2003</strong><span>Serving Plymouth &amp; the NW metro</span></div>
-    <div class="trust-item reveal"><strong>4.8★ Rated</strong><span>191 Google reviews</span></div>
-    <div class="trust-item reveal"><strong>Owner-Operated</strong><span>Your car is fixed by the owner</span></div>
-    <div class="trust-item reveal"><strong>Up-Front Pricing</strong><span>Out-the-door quotes, no surprises</span></div>
-  </section>
+  <!-- HERO: scroll scrubs real auto-shop footage frame by frame -->
+  <section class="scrollhero" id="scrollHero">
+    <div class="stage" id="stage">
+      <canvas id="frameCanvas"></canvas>
+      <video id="heroVideo" src="hero.mp4" poster="poster.jpg" muted loop playsinline preload="none"></video>
+      <img id="heroPoster" src="poster.jpg" alt="A mechanic working on an engine in an auto repair shop" />
+      <div class="stage-overlay"></div>
 
-  <!-- ============ SERVICES ============ -->
-  <section class="services" id="services">
-    <div class="section-head reveal">
-      <p class="kicker">What we do</p>
-      <h2>From check-engine lights<br />to full transmissions</h2>
-    </div>
-    <div class="services-grid">
-      <article class="service-card reveal">
-        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700&q=70" alt="Close-up of engine belts and pulleys" loading="lazy" />
-        <div class="service-body">
-          <h3>Diagnostics &amp; Check Engine</h3>
-          <p>Correct diagnosis the first time — electrical gremlins, warning lights, and hard-to-pin-down problems are the specialty here.</p>
+      <div class="caps">
+        <div class="cap" id="cap1">
+          <p class="cap-ey">Plymouth, MN · Owner-operated since 2003</p>
+          <h1 class="cap-title">Honest Auto</h1>
+          <p class="cap-sub">Fair, up-front auto repair · 4.8★ on Google</p>
         </div>
-      </article>
-      <article class="service-card reveal">
-        <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=700&q=70" alt="Fresh oil being poured into an engine" loading="lazy" />
-        <div class="service-body">
-          <h3>Oil Changes &amp; Maintenance</h3>
-          <p>Preventative care that keeps small issues from becoming big bills — and an honest read on what can safely wait.</p>
+        <div class="cap" id="cap2"><h2 class="cap-line">Honest by name.</h2></div>
+        <div class="cap" id="cap3"><h2 class="cap-line">Honest by trade.</h2></div>
+        <div class="cap" id="cap4">
+          <h2 class="cap-line">Done right the first time.</h2>
+          <p class="cap-note">Keep scrolling ↓</p>
         </div>
-      </article>
-      <article class="service-card reveal">
-        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=700&q=70" alt="Mechanic's hands turning a wrench on an engine" loading="lazy" />
-        <div class="service-body">
-          <h3>Brakes, Steering &amp; Suspension</h3>
-          <p>Wobbles, pulls, squeaks, and shakes — fixed so your vehicle feels solid again on every Minnesota road.</p>
-        </div>
-      </article>
-      <article class="service-card reveal">
-        <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=700&q=70" alt="Technician working under the raised hood of an SUV in a shop" loading="lazy" />
-        <div class="service-body">
-          <h3>Engine &amp; Transmission</h3>
-          <p>Major mechanical work handled in-house — from a rough idle to a complete transmission, with a realistic estimate before any wrench turns.</p>
-        </div>
-      </article>
-      <article class="service-card reveal">
-        <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=700&q=70" alt="A workshop wall organized with rows of wrenches" loading="lazy" />
-        <div class="service-body">
-          <h3>Electrical Repair</h3>
-          <p>Batteries, alternators, wiring, and the strange stuff other shops give up on — diagnosed methodically, not by parts-swapping.</p>
-        </div>
-      </article>
-      <article class="service-card reveal">
-        <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=700&q=70" alt="A car driving a snowy evergreen-lined Minnesota road" loading="lazy" />
-        <div class="service-body">
-          <h3>Winter-Ready Checks</h3>
-          <p>Battery, tires, fluids, and heat — make sure your car is ready before the first hard freeze hits the metro.</p>
-        </div>
-      </article>
+      </div>
+
+      <div class="startcue" id="startCue"><span class="wheel"></span>Scroll to begin</div>
+      <div class="loadnote" id="loadNote">Loading · 0%</div>
+      <div class="scrubbar"><i id="scrubFill"></i></div>
     </div>
   </section>
 
-  <!-- ============ ABOUT ============ -->
-  <section class="about" id="about">
-    <div class="about-media reveal">
-      <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=900&q=70" alt="A focused technician working on an engine bay" />
-      <div class="about-badge">
-        <strong>20+</strong>
-        <span>years serving<br />Plymouth</span>
+  <main>
+    <!-- ABOUT -->
+    <section class="block lift" id="about">
+      <div class="wrap intro">
+        <div>
+          <p class="eyebrow reveal">Our story</p>
+          <h2 class="reveal d1">A shop where the owner still turns the wrenches.</h2>
+          <p class="reveal d2">Honest Auto opened in 2003 with a simple idea: tell people the truth about their cars. Owner Nick Roehl — a veteran technician with more than two decades of diagnostic and repair experience — still personally handles the work, keeps you informed, and gives you an out-the-door price before the job starts.</p>
+          <p class="reveal d3">That's why neighbors recommend the shop by name, and why customers keep coming back year after year: what needs fixing gets fixed, and what can wait, Nick will tell you it can wait.</p>
+          <div class="stats reveal d3">
+            <div class="stat"><b data-count="23">0</b><small>Years in business</small></div>
+            <div class="stat"><b>4.8★</b><small>Google rating</small></div>
+            <div class="stat"><b data-count="191">0</b><small>Google reviews</small></div>
+          </div>
+        </div>
+        <div class="photo reveal d2">
+          <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?q=80&w=1100&auto=format&fit=crop" alt="A focused technician working on an engine bay" loading="lazy" />
+          <div class="badge"><b>Since 2003</b><small>Owner-operated</small></div>
+        </div>
       </div>
-    </div>
-    <div class="about-copy">
-      <p class="kicker reveal">Our story</p>
-      <h2 class="reveal">A shop where the owner<br />still turns the wrenches</h2>
-      <p class="reveal">Honest Auto opened its doors in <strong>2003</strong> with a simple idea: tell people
-        the truth about their cars. Owner <strong>Nick Roehl</strong> — a veteran technician with more than
-        two decades of diagnostic and repair experience — still personally handles the work, keeps you
-        informed through the whole process, and gives you an out-the-door price before the job starts.</p>
-      <p class="reveal">That's why neighbors on Nextdoor recommend the shop by name, and why customers
-        keep coming back year after year: what needs fixing gets fixed, and what can wait — Nick will
-        tell you it can wait.</p>
-      <ul class="about-points reveal">
-        <li>Fair, up-front, out-the-door quotes</li>
-        <li>Clear communication at every step</li>
-        <li>Preventative advice, not pressure</li>
-      </ul>
-      <a class="btn btn-primary reveal" href="tel:+16125997331">Talk to Nick — (612) 599-7331</a>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ REVIEWS ============ -->
-  <section class="reviews" id="reviews">
-    <div class="section-head reveal">
-      <p class="kicker">Word around Plymouth</p>
-      <h2>Real reviews, real neighbors</h2>
-      <p class="section-sub"><span class="stars" aria-hidden="true">★★★★★</span> 4.8 average across 191 Google reviews</p>
-    </div>
-    <div class="reviews-grid">
-      <blockquote class="review-card reveal">
-        <p>“Fair prices, and will let you know what needs to be completed, and what can wait.”</p>
-        <footer>— David Wagner · ★★★★★</footer>
-      </blockquote>
-      <blockquote class="review-card reveal">
-        <p>“I had my car back. The wobble was gone and my vehicle felt solid.”</p>
-        <footer>— Barb Makousky · ★★★★★</footer>
-      </blockquote>
-      <blockquote class="review-card reveal">
-        <p>“Got my car back next day and for cheaper than I was quoted.”</p>
-        <footer>— Mitchell Smyka · ★★★★★</footer>
-      </blockquote>
-      <blockquote class="review-card reveal">
-        <p>“Nick is very trustworthy and a great problem solver.”</p>
-        <footer>— Verified Google review · ★★★★★</footer>
-      </blockquote>
-      <blockquote class="review-card reveal">
-        <p>“They gave very fair, up front, out the door pricing with each repair.”</p>
-        <footer>— Verified Google review · ★★★★★</footer>
-      </blockquote>
-      <blockquote class="review-card review-card-cta reveal">
-        <p>Had a good experience at the shop?</p>
-        <footer><a href="https://www.google.com/maps/search/?api=1&query=Honest+Auto+Inc+17730+Old+Rockford+Rd+Plymouth+MN+55446" target="_blank" rel="noopener">Leave a Google review →</a></footer>
-      </blockquote>
-    </div>
-  </section>
+    <!-- SERVICES -->
+    <section class="block" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow reveal">What we do</p>
+          <h2 class="reveal d1">From check-engine lights to full transmissions.</h2>
+          <p class="reveal d2">Honest diagnostics and repairs for nearly any make or model — with a realistic estimate before any wrench turns.</p>
+        </div>
+        <div class="cards">
+          <article class="ecard reveal d1">
+            <div class="ph"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=1100&auto=format&fit=crop" alt="Close-up of engine belts and pulleys" loading="lazy" /></div>
+            <div class="body"><h3>Diagnostics &amp; Check Engine</h3><p>Correct diagnosis the first time — electrical gremlins, warning lights, and hard-to-pin-down problems are the specialty here.</p></div>
+          </article>
+          <article class="ecard reveal d2">
+            <div class="ph"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1100&auto=format&fit=crop" alt="Fresh oil being poured into an engine" loading="lazy" /></div>
+            <div class="body"><h3>Oil Changes &amp; Maintenance</h3><p>Preventative care that keeps small issues from becoming big bills — and an honest read on what can safely wait.</p></div>
+          </article>
+          <article class="ecard reveal d3">
+            <div class="ph"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=1100&auto=format&fit=crop" alt="A mechanic's hands turning a wrench on an engine" loading="lazy" /></div>
+            <div class="body"><h3>Brakes, Steering &amp; Suspension</h3><p>Wobbles, pulls, squeaks, and shakes — fixed so your vehicle feels solid again on every Minnesota road.</p></div>
+          </article>
+          <article class="ecard reveal d1">
+            <div class="ph"><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=1100&auto=format&fit=crop" alt="Technician working under the raised hood of an SUV" loading="lazy" /></div>
+            <div class="body"><h3>Engine &amp; Transmission</h3><p>Major mechanical work handled in-house — from a rough idle to a complete transmission, with a realistic estimate up front.</p></div>
+          </article>
+          <article class="ecard reveal d2">
+            <div class="ph"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?q=80&w=1100&auto=format&fit=crop" alt="A workshop wall organized with rows of wrenches" loading="lazy" /></div>
+            <div class="body"><h3>Electrical Repair</h3><p>Batteries, alternators, wiring, and the strange stuff other shops give up on — diagnosed methodically, not by parts-swapping.</p></div>
+          </article>
+          <article class="ecard reveal d3">
+            <div class="ph"><img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?q=80&w=1100&auto=format&fit=crop" alt="A car on a snowy evergreen-lined Minnesota road" loading="lazy" /></div>
+            <div class="body"><h3>Winter-Ready Checks</h3><p>Battery, tires, fluids, and heat — make sure your car is ready before the first hard freeze hits the metro.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <!-- ============ VISIT / HOURS / MAP ============ -->
-  <section class="visit" id="visit">
-    <div class="visit-info">
-      <p class="kicker reveal">Stop by the shop</p>
-      <h2 class="reveal">Hours &amp; directions</h2>
-      <address class="reveal">
-        <strong>Honest Auto Inc.</strong><br />
-        17730 Old Rockford Rd<br />
-        Plymouth, MN 55446
-      </address>
-      <table class="hours reveal">
-        <tr><td>Monday</td><td>9:30 AM – 6:00 PM</td></tr>
-        <tr><td>Tuesday</td><td>9:30 AM – 5:00 PM</td></tr>
-        <tr><td>Wednesday</td><td>9:30 AM – 6:00 PM</td></tr>
-        <tr><td>Thursday</td><td>9:30 AM – 6:00 PM</td></tr>
-        <tr><td>Friday – Sunday</td><td>Closed</td></tr>
-      </table>
-      <div class="visit-actions reveal">
-        <a class="btn btn-primary" href="tel:+16125997331">Call (612) 599-7331</a>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Honest+Auto+Inc+17730+Old+Rockford+Rd+Plymouth+MN+55446" target="_blank" rel="noopener">Get Directions</a>
-        <a class="btn btn-ghost" href="https://www.facebook.com/honestautoplymouth/" target="_blank" rel="noopener">Facebook</a>
+    <!-- GALLERY -->
+    <section class="block" id="gallery">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow reveal">In the shop</p>
+          <h2 class="reveal d1">Real work, done in-house.</h2>
+        </div>
+        <div class="gallery reveal d1">
+          <a class="tall" href="#"><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=900&auto=format&fit=crop" alt="Technician under the hood" loading="lazy" /></a>
+          <a class="wide" href="#"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?q=80&w=1100&auto=format&fit=crop" alt="Wall of organized wrenches" loading="lazy" /></a>
+          <a href="#"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=900&auto=format&fit=crop" alt="Engine belts close-up" loading="lazy" /></a>
+          <a href="#"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=900&auto=format&fit=crop" alt="Oil change" loading="lazy" /></a>
+          <a class="wide" href="#"><img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?q=80&w=1100&auto=format&fit=crop" alt="Technician at the engine bay" loading="lazy" /></a>
+          <a href="#"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=900&auto=format&fit=crop" alt="Wrench on an engine" loading="lazy" /></a>
+        </div>
       </div>
-    </div>
-    <div class="visit-map reveal">
-      <iframe
-        title="Map to Honest Auto Inc., 17730 Old Rockford Rd, Plymouth MN"
-        src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sHonest+Auto+17730+Old+Rockford+Rd+Plymouth+MN+55446"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ CLOSING CTA ============ -->
-  <section class="closing">
-    <div class="closing-inner reveal">
-      <h2>One call. An honest answer.</h2>
-      <p>Tell us what your car is doing — we'll tell you what it needs, what it'll cost, and what can wait.</p>
-      <a class="btn btn-primary btn-lg" href="tel:+16125997331">Call (612) 599-7331</a>
-    </div>
-  </section>
+    <!-- REVIEWS -->
+    <section class="block" id="reviews">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow reveal">Word around Plymouth</p>
+          <h2 class="reveal d1">Real reviews, real neighbors.</h2>
+          <p class="reveal d2"><span style="color:var(--amber)">★★★★★</span> 4.8 average across 191 Google reviews</p>
+        </div>
+        <div class="quotes">
+          <div class="quote reveal d1"><div class="stars">★★★★★</div><p>"Fair prices, and will let you know what needs to be completed, and what can wait."</p><div class="who">— David Wagner</div></div>
+          <div class="quote reveal d2"><div class="stars">★★★★★</div><p>"I had my car back. The wobble was gone and my vehicle felt solid."</p><div class="who">— Barb Makousky</div></div>
+          <div class="quote reveal d3"><div class="stars">★★★★★</div><p>"Got my car back next day and for cheaper than I was quoted."</p><div class="who">— Mitchell Smyka</div></div>
+          <div class="quote reveal d1"><div class="stars">★★★★★</div><p>"Nick is very trustworthy and a great problem solver."</p><div class="who">— Verified Google review</div></div>
+          <div class="quote reveal d2"><div class="stars">★★★★★</div><p>"They gave very fair, up front, out the door pricing with each repair."</p><div class="who">— Verified Google review</div></div>
+          <div class="quote reveal d3"><div class="stars" style="opacity:.5">★★★★★</div><p>Had a good experience at the shop?</p><div class="who"><a href="https://www.google.com/maps/search/?api=1&query=Honest+Auto+Inc+17730+Old+Rockford+Rd+Plymouth+MN+55446" target="_blank" rel="noopener" style="color:var(--amber)">Leave a Google review →</a></div></div>
+        </div>
+      </div>
+    </section>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="footer-grid">
-      <div>
-        <p class="footer-brand">Honest <em>Auto</em> Inc.</p>
-        <p>Owner-operated auto repair in Plymouth, Minnesota — since 2003.</p>
+    <!-- VISIT -->
+    <section class="block" id="visit">
+      <div class="wrap visit">
+        <div class="reveal">
+          <p class="eyebrow">Stop by the shop</p>
+          <h2>Hours &amp; directions.</h2>
+          <address>
+            <strong style="color:var(--ink)">Honest Auto Inc.</strong><br />
+            17730 Old Rockford Rd<br />
+            Plymouth, MN 55446
+          </address>
+          <table class="hours">
+            <tr><td>Monday</td><td>9:30 AM – 6:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>9:30 AM – 5:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>9:30 AM – 6:00 PM</td></tr>
+            <tr><td>Thursday</td><td>9:30 AM – 6:00 PM</td></tr>
+            <tr><td>Friday – Sunday</td><td>Closed</td></tr>
+          </table>
+          <p class="confirm">Hours vary by listing — please call ahead to confirm.</p>
+          <div class="cta">
+            <a class="btn" href="tel:+16125997331">Call (612) 599-7331</a>
+            <a class="btn ghost" href="sms:+17632203280">Text the Shop</a>
+            <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Honest+Auto+Inc+17730+Old+Rockford+Rd+Plymouth+MN+55446" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <div class="map reveal d1">
+          <iframe title="Map to Honest Auto Inc., 17730 Old Rockford Rd, Plymouth MN" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-93.55%2C45.00%2C-93.46%2C45.04&layer=mapnik&marker=45.0200%2C-93.5040"></iframe>
+        </div>
       </div>
-      <div>
-        <p class="footer-head">Contact</p>
-        <p><a href="tel:+16125997331">(612) 599-7331</a><br />
-           <a href="sms:+17632203280">Text: (763) 220-3280</a></p>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="block closing">
+      <div class="wrap reveal">
+        <h2>One call. An honest answer.</h2>
+        <p>Tell us what your car is doing — we'll tell you what it needs, what it'll cost, and what can wait.</p>
+        <a class="btn" href="tel:+16125997331">Call (612) 599-7331</a>
       </div>
-      <div>
-        <p class="footer-head">Find us</p>
-        <p><a href="https://www.google.com/maps/dir/?api=1&destination=Honest+Auto+Inc+17730+Old+Rockford+Rd+Plymouth+MN+55446" target="_blank" rel="noopener">17730 Old Rockford Rd,<br />Plymouth, MN 55446</a></p>
-      </div>
-      <div>
-        <p class="footer-head">Follow</p>
-        <p><a href="https://www.facebook.com/honestautoplymouth/" target="_blank" rel="noopener">Facebook</a></p>
-      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div class="brand">HONEST <span style="color:var(--amber)">AUTO</span></div>
+      <small>Owner-operated auto repair · Plymouth, MN — since 2003</small>
+      <small>© 2026 Honest Auto Inc.</small>
     </div>
-    <p class="footer-fine">© <span id="year"></span> Honest Auto Inc. · Plymouth, Minnesota</p>
   </footer>
 
-  <script src="script.js"></script>
+<script>
+(function(){
+  "use strict";
+  var FRAME_COUNT = 130;
+  var framePath = function(n){ return "frames/f" + String(n).padStart(3, "0") + ".jpg"; };
+
+  var reduce  = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var canScrub = !reduce && window.matchMedia("(min-width:768px) and (pointer:fine)").matches;
+
+  var section = document.getElementById("scrollHero");
+  var stage   = document.getElementById("stage");
+  var canvas  = document.getElementById("frameCanvas");
+  var ctx     = canvas.getContext("2d", { alpha:false });
+  var video   = document.getElementById("heroVideo");
+  var loadNote= document.getElementById("loadNote");
+  var startCue= document.getElementById("startCue");
+  var scrubFill = document.getElementById("scrubFill");
+  var cap1 = document.getElementById("cap1"), cap2 = document.getElementById("cap2"),
+      cap3 = document.getElementById("cap3"), cap4 = document.getElementById("cap4");
+
+  function band(p,a,b){ var v=(p-a)/(b-a); return v<0?0:(v>1?1:v); }
+  function seg(p, inS,inE, outS,outE){ return Math.min(band(p,inS,inE), 1-band(p,outS,outE)); }
+
+  if(!canScrub){
+    document.body.classList.add("fallback");
+    cap1.style.opacity = 1;
+    if(reduce){ document.body.classList.add("show-poster"); }
+    else { document.body.classList.add("show-video"); video.play().catch(function(){}); }
+    if(loadNote) loadNote.style.display = "none";
+    if(startCue) startCue.style.opacity = 0;
+    initReveals(); initCounts(); initNav();
+    return;
+  }
+
+  var frames = [], loaded = 0, curIdx = -1, ticking = false;
+  function drawCover(img){
+    var cw=canvas.width, ch=canvas.height, iw=img.naturalWidth, ih=img.naturalHeight;
+    if(!iw||!ih) return;
+    var s=Math.max(cw/iw, ch/ih), w=iw*s, h=ih*s;
+    ctx.drawImage(img, (cw-w)/2, (ch-h)/2, w, h);
+  }
+  function drawNearest(idx){
+    var img = frames[idx];
+    if(img && img.complete && img.naturalWidth){ drawCover(img); return; }
+    for(var d=1; d<FRAME_COUNT; d++){
+      var a=frames[idx-d]; if(a && a.complete && a.naturalWidth){ drawCover(a); return; }
+      var b=frames[idx+d]; if(b && b.complete && b.naturalWidth){ drawCover(b); return; }
+    }
+  }
+  function sizeCanvas(){
+    var dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    canvas.width  = Math.round(stage.clientWidth  * dpr);
+    canvas.height = Math.round(stage.clientHeight * dpr);
+    drawNearest(curIdx < 0 ? 0 : curIdx);
+  }
+  function choreograph(p){
+    cap1.style.opacity   = String(1 - band(p, 0.06, 0.15));
+    cap1.style.transform = "translateY(" + (-band(p,0,0.15)*90) + "px)";
+    cap2.style.opacity   = String(seg(p, 0.18,0.25, 0.34,0.41));
+    cap2.style.transform = "translate(" + (-(1-band(p,0.18,0.26))*60) + "px," + (-band(p,0.34,0.41)*50) + "px)";
+    cap3.style.opacity   = String(seg(p, 0.44,0.51, 0.60,0.67));
+    cap3.style.transform = "translateY(" + ((1-band(p,0.44,0.52))*70 - band(p,0.60,0.67)*60) + "px)";
+    cap4.style.opacity   = String(band(p, 0.72, 0.80));
+    cap4.style.transform = "translateY(" + ((1-band(p,0.72,0.82))*60) + "px)";
+    startCue.style.opacity = String(1 - band(p, 0.0, 0.05));
+    scrubFill.style.width  = (p*100) + "%";
+  }
+  function update(){
+    ticking = false;
+    var total = section.offsetHeight - window.innerHeight;
+    var p = total > 0 ? (window.scrollY - section.offsetTop) / total : 0;
+    p = p<0?0:(p>1?1:p);
+    var idx = Math.round(p * (FRAME_COUNT - 1));
+    if(idx !== curIdx){ curIdx = idx; drawNearest(idx); }
+    choreograph(p);
+    document.body.classList.toggle("nav-show", window.scrollY > window.innerHeight * 0.7);
+  }
+  function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+  function updateLoad(){
+    var pct = Math.round(loaded / FRAME_COUNT * 100);
+    if(loadNote){ loadNote.textContent = "Loading · " + pct + "%"; if(loaded >= FRAME_COUNT) loadNote.style.display = "none"; }
+  }
+  function preload(){
+    for(var i=0;i<FRAME_COUNT;i++){
+      (function(i){
+        var im = new Image();
+        im.decoding = "async";
+        im.onload = function(){ loaded++; updateLoad(); if(i===0){ drawNearest(0); } };
+        im.src = framePath(i+1);
+        frames[i] = im;
+      })(i);
+    }
+  }
+  sizeCanvas();
+  window.addEventListener("resize", function(){ sizeCanvas(); onScroll(); });
+  window.addEventListener("scroll", onScroll, { passive:true });
+  (window.requestIdleCallback || function(f){ setTimeout(f, 200); })(preload);
+  update();
+  window.__heroSeek = function(p){
+    var total = section.offsetHeight - window.innerHeight;
+    window.scrollTo({ top: section.offsetTop + p*total, behavior:"instant" });
+    update();
+  };
+
+  initReveals(); initCounts(); initNav();
+
+  function initNav(){ document.body.classList.toggle("nav-show", window.scrollY > window.innerHeight * 0.7); }
+  function initReveals(){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold:0.15, rootMargin:"0px 0px -8% 0px" });
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }
+  function initCounts(){
+    var counted = false;
+    function run(){
+      if(counted) return; counted = true;
+      document.querySelectorAll("[data-count]").forEach(function(el){
+        var target = parseInt(el.getAttribute("data-count"), 10), start = null, dur = 1400;
+        function step(ts){
+          if(!start) start = ts;
+          var t = Math.min((ts-start)/dur, 1), eased = 1 - Math.pow(1-t, 3);
+          el.textContent = Math.round(target*eased).toLocaleString();
+          if(t<1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }
+    var wrap = document.querySelector(".stats");
+    if(wrap){
+      var sio = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ run(); sio.disconnect(); } }); }, { threshold:0.4 });
+      sio.observe(wrap);
+    }
+  }
+})();
+</script>
 </body>
 </html>
