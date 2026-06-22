@@ -56,7 +56,21 @@
   .btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(240,169,63,.7);background:var(--amber2)}
   .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
   .btn.ghost:hover{border-color:var(--amber)}
-  @media(max-width:760px){.nav-links a:not(.btn){display:none}}
+  .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:40px;background:transparent;border:1px solid var(--line);border-radius:8px;cursor:pointer;padding:0 10px}
+  .nav-toggle span{display:block;height:2px;width:100%;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+  body.menu-open .nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  body.menu-open .nav-toggle span:nth-child(2){opacity:0}
+  body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  @media(max-width:760px){
+    .nav{flex-wrap:wrap}
+    .nav-toggle{display:flex}
+    .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+      background:rgba(16,19,23,.98);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+      padding:6px 0 14px;max-height:0;overflow:hidden;transition:max-height .35s ease}
+    body.menu-open .nav-links{max-height:420px}
+    .nav-links a{display:block;padding:14px 28px;font-size:1.02rem;color:var(--ink)}
+    .nav-links a.btn{margin:12px 28px 0;justify-content:center}
+  }
 
   /* SCROLL-SCRUB HERO */
   .scrollhero{position:relative;height:340vh;background:#0a0d11}
@@ -171,6 +185,9 @@
       <a href="#visit">Hours &amp; Directions</a>
       <a class="btn" href="tel:+16125997331">(612) 599-7331</a>
     </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
 
   <!-- HERO: scroll scrubs real auto-shop footage frame by frame -->
@@ -376,7 +393,8 @@
     else { document.body.classList.add("show-video"); video.play().catch(function(){}); }
     if(loadNote) loadNote.style.display = "none";
     if(startCue) startCue.style.opacity = 0;
-    initReveals(); initCounts(); initNav();
+    window.addEventListener("scroll", function(){ document.body.classList.toggle("nav-show", window.scrollY > window.innerHeight*0.55); }, { passive:true });
+    initReveals(); initCounts(); initNav(); initMenu();
     return;
   }
 
@@ -450,9 +468,20 @@
     update();
   };
 
-  initReveals(); initCounts(); initNav();
+  initReveals(); initCounts(); initNav(); initMenu();
 
   function initNav(){ document.body.classList.toggle("nav-show", window.scrollY > window.innerHeight * 0.7); }
+  function initMenu(){
+    var t=document.getElementById("navToggle");
+    if(!t) return;
+    t.addEventListener("click", function(){
+      var open=document.body.classList.toggle("menu-open");
+      t.setAttribute("aria-expanded", open?"true":"false");
+    });
+    document.querySelectorAll(".nav-links a").forEach(function(a){
+      a.addEventListener("click", function(){ document.body.classList.remove("menu-open"); t.setAttribute("aria-expanded","false"); });
+    });
+  }
   function initReveals(){
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
